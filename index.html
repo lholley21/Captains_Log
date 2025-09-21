@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Captain's Log</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Crimson+Text:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="title-bar">
+      <span>🛞 Captain's Log</span>
+      <div class="window-buttons">
+        <button id="min-btn">–</button>
+        <button id="close-btn">x</button>
+      </div>
+    </div>
+    <div class="app-container">
+      <div class="container">
+        <header class="header">
+          <h1 class="title">Captain's Log</h1>
+        </header>
+
+        <section class="top-grid">
+          <div class="date-card">
+            <div id="day-name" class="day-name">Sunday</div>
+            <div class="day-circle">
+              <span id="day-number">21</span>
+            </div>
+            <div id="month-name" class="month-name">September</div>
+          </div>
+
+          <div class="progress-card">
+            <div class="progress-title">Progression</div>
+            <div class="progress-outer">
+              <div
+                id="progress-inner"
+                class="progress-inner"
+                style="width: 0%"
+              ></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="input-row">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="Write your task here..."
+          />
+          <button id="newTask" type="button" class="add-btn">+</button>
+        </section>
+
+        <section class="parchment">
+          <ul id="task-list" class="task-list"></ul>
+        </section>
+
+        <button id="end-day" class="finish-day-btn">Finish the Day</button>
+      </div>
+    </div>
+
+    <div id="status-modal" class="modal">
+      <div class="modal-content">
+        <h2>Daily Report</h2>
+        <p id="status-text"></p>
+        <button id="close-modal">OK</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
